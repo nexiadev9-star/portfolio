@@ -1,0 +1,517 @@
+/* ===== COULEURS DU SITE =====
+   Vert-bleu foncé  : #104D57  (en-tête et pied de page)
+   Vert-bleu clair  : #E7F2F0  (fond de la page)
+   Vert-bleu moyen  : #CFE5E1  (fond de la section projets)
+   Texte            : #183A40
+   Orange           : #A8472B  (section contact, détails)
+   Orange clair     : #F6C9A5  (survol, présentation)
+*/
+
+
+/* ===== BASE DE LA PAGE ===== */
+
+html {
+    scroll-behavior: smooth;  /* scroll-behavior: smooth = fait défiler la page en douceur */
+}
+
+body {          /* body = contenu visible de la page */
+    margin: 0;                       /* margin: 0 = enlève la marge de 8px autour de la page, pour que l'en-tête et le pied de page touchent les bords */
+    background-color: #E7F2F0;       /* Bleu-vert clair */
+    color: #183A40;                  /* color dans body = couleur générale du texte de la page */
+    font-family: "Poppins", Arial, sans-serif;  /* font-family = police du site ; Poppins vient de Google Fonts ; Arial, sans-serif = polices de secours */
+    line-height: 1.6;                /* line-height = espace entre les lignes du texte */
+}
+
+h1 {           /* h1 = titre principal */
+    color: #FFFFFF;        /* NEXIA en blanc */
+    font-size: 3.5rem;     /* font-size = taille du texte ; rem = suit la taille de base du texte (3.5rem = environ 56px) */
+    text-align: center;    /* text-align: center = texte centré */
+    line-height: 1.2;      /* line-height: 1.2 = la hauteur de ligne vaut 1,2 fois la taille de la police */
+    margin: 0;             /* margin: 0 = enlève l'espace autour du titre */
+}
+
+h2 {           /* h2 = titres des sections */
+    font-size: 2rem;                 /* Taille du titre */
+    border-left: 6px solid #A8472B;  /* border-left = trait orange à gauche du titre */
+    padding-left: 1rem;              /* padding-left = espace entre le trait et le texte */
+    margin-top: 0;                   /* margin-top: 0 = enlève l'espace au-dessus du titre */
+}
+
+h3 {           /* h3 = titres des projets */
+    color: #104D57;        /* Bleu canard */
+    font-size: 1.2rem;     /* Taille du titre du projet */
+    margin: 0.5rem 0;      /* margin = espace extérieur : 0.5rem en haut et en bas, 0 sur les côtés */
+}
+
+section {
+    margin: 0;               /* margin: 0 = les sections touchent les bords : ce sont des bandes de couleur */
+    padding: 4rem 8%;        /* padding = espace intérieur : 4rem en haut et en bas, 8% de la largeur sur les côtés */
+}                            /* Plus de bordure autour des sections : les bandes de couleur suffisent */
+
+
+/* ===== EN-TÊTE ET MENU ===== */
+
+header {     /* En-tête de mon portfolio */
+    background-color: #104D57;  /* Bleu canard profond */
+    padding: 3rem 1.5rem 2rem;  /* Espace intérieur : 3rem en haut, 1.5rem sur les côtés, 2rem en bas */
+}
+
+.metier {    /* .metier = courte présentation sous mon nom */
+    color: #F6C9A5;          /* Orange clair */
+    font-size: 1.2rem;       /* Taille du texte */
+    text-align: center;      /* Texte centré */
+    margin: 0.5rem 0 2rem;   /* margin = 0.5rem au-dessus, 0 sur les côtés, 2rem en dessous */
+}
+
+nav ul {
+    display: flex;           /* display: flex = affiche les liens du menu côte à côte */
+    flex-wrap: wrap;         /* flex-wrap: wrap = les liens passent à la ligne si la place manque */
+    gap: 2rem;               /* gap = espace entre les liens du menu */
+    list-style: none;        /* list-style: none = enlève les puces de la liste */
+    justify-content: center; /* justify-content: center = centre les liens du menu */
+    padding: 0;              /* padding: 0 = enlève l'espace intérieur de la liste */
+    margin: 0;               /* margin: 0 = enlève l'espace autour de la liste */
+}
+
+nav a {
+    color: #FFFFFF;          /* Liens du menu en blanc */
+    font-weight: 600;        /* font-weight = épaisseur du texte (600 = semi-gras) */
+    text-decoration: none;   /* text-decoration: none = enlève le soulignement */
+}
+
+nav a:hover {
+    color: #F6C9A5;               /* Au passage de la souris : orange clair */
+    text-decoration: underline;   /* underline = le lien se souligne */
+}
+
+a:hover {
+    color: #A8472B;   /* a:hover = couleur des autres liens au passage de la souris */
+}
+
+
+/* ===== SECTION À PROPOS ===== */
+
+#apropos {
+    display: flex;                    /* Place les éléments côte à côte */
+    align-items: center;              /* Aligne les éléments verticalement */
+    gap: 40px;                        /* Espace entre les éléments */
+    flex-wrap: wrap;                  /* Autorise les éléments à passer à la ligne */
+    justify-content: space-between;   /* space-between = le texte à gauche (aligné sur le titre), l'image à droite */
+}
+
+#apropos h2 {
+    width: 100%;                      /* Le titre occupe toute la largeur de la section */
+    margin-bottom: 0;                 /* Rapproche le titre du texte */
+}
+
+#apropos p {                          /* Présentation personnelle */
+    max-width: 500px;                 /* max-width = largeur maximale : une ligne trop longue se lit mal */
+    font-size: 1.15rem;               /* Texte un peu plus grand */
+    line-height: 1.7;                 /* Espace entre les lignes */
+}
+
+#apropos img {                        /* Illustration de la section À propos */
+    width: 550px;                     /* Largeur de l'image */
+    height: 280px;                    /* Hauteur de l'image */
+    object-fit: cover;                /* Remplit l'espace sans déformer l'image */
+    object-position: right;           /* Privilégie la partie droite de l'image */
+    max-width: 100%;                  /* Évite de dépasser l'espace disponible */
+}
+
+
+/* ===== SECTION PROJETS ===== */
+
+.projets {
+    background-color: #CFE5E1;        /* Fond bleu-vert moyen : la section se distingue de À propos */
+    display: flex;                    /* display: flex = place les projets côte à côte */
+    flex-wrap: wrap;                  /* flex-wrap: wrap = permet aux projets de passer à la ligne */
+    gap: 24px;                        /* gap = espace entre les projets */
+    justify-content: center;          /* justify-content: center = place les cartes au centre */
+}
+
+.projets h2 {
+    width: 100%;                      /* width: 100% = le titre prend toute la largeur */
+}
+
+.carte {
+    background-color: #FFFFFF;        /* Fond blanc des cartes */
+    border-top: 6px solid #A8472B;    /* border-top = bande orange en haut de la carte */
+    border-radius: 16px;              /* border-radius = arrondit les quatre coins de la carte */
+    padding: 16px;                    /* padding = espace entre le texte et le bord de la carte */
+    width: 40%;                       /* width = largeur de chaque carte : 40% = 2 cartes par ligne, jamais une carte seule */
+    min-width: 280px;                 /* min-width = largeur minimale : sur téléphone, la carte ne devient pas trop étroite */
+    box-shadow: 0 4px 14px rgba(16, 77, 87, 0.15);  /* box-shadow = ombre douce sous la carte */
+    transition: transform 0.2s;       /* transition = le mouvement au survol est progressif */
+}
+
+.carte:hover {
+    transform: translateY(-6px);      /* transform: translateY(-6px) = la carte monte de 6px au passage de la souris */
+}
+
+.carte img {
+    width: 100%;                      /* L'image prend toute la largeur de la carte */
+    height: 220px;                    /* Même hauteur pour toutes les images, les cartes restent alignées */
+    object-fit: contain;              /* contain = l'image entière reste visible, sans être coupée */
+    border-radius: 8px;               /* Coins arrondis de l'image */
+}
+
+
+/* ===== SECTION CONTACT ===== */
+
+#contact {
+    background-color: #CFE5E1;       
+}
+
+.bouton {                             /* .bouton = lien qui ressemble à un bouton */
+    display: inline-block;            /* inline-block = le lien peut avoir un espace intérieur */
+    background-color: #A8472B;        /* Fond orange */
+    color: #FFFFFF;                   /* Texte blanc */
+    font-weight: 600;                 /* Texte semi-gras */
+    padding: 0.9rem 2rem;             /* padding = espace à l'intérieur du bouton */
+    border-radius: 2rem;              /* border-radius = coins très arrondis */
+    text-decoration: none;            /* Enlève le soulignement */
+}
+
+/* ===== ESPACEMENT DES BOUTONS CONTACT ===== */
+
+/* ===== BOUTON LINKEDIN ===== */
+
+#contact .bouton + .bouton {
+
+    margin-left: 12px;
+    /* Ajoute un espace à gauche du bouton LinkedIn */
+
+    background-color: transparent;
+    /* transparent = laisse apparaître le fond de la section */
+
+    color: #104D57;
+    /* Met le texte en bleu canard */
+
+    border: 2px solid #104D57;
+    /* Ajoute une bordure de 2 pixels en bleu canard */
+
+}
+
+/* ===== SURVOL DU BOUTON LINKEDIN ===== */
+
+#contact .bouton + .bouton:hover {
+
+    background-color: #104D57;
+    /* Le fond devient bleu canard au passage de la souris */
+
+    color: #FFFFFF;
+    /* Le texte devient blanc pour rester lisible */
+
+}
+
+.bouton:hover {
+    background-color: #104D57;        /* Au passage de la souris : fond bleu canard */
+    color: #FFFFFF;                   /* Texte blanc */
+}
+
+
+/* ===== PIED DE PAGE ===== */
+
+footer {
+    background-color: #104D57;        /* Même bleu canard que l'en-tête */
+    color: #FFFFFF;                   /* Texte blanc */
+    text-align: center;               /* Texte centré */
+    padding: 2rem 8%;                 /* Espace intérieur */
+}
+
+footer p {
+    margin: 0;                        /* Enlève l'espace autour du paragraphe */
+}
+
+
+/* ===== PETITS ÉCRANS ===== */
+
+@media (max-width: 768px) {           /* @media = adapte le site à l'écran ; 768px = petit écran */
+    h1 {
+        font-size: 2.5rem;            /* Titre plus petit sur téléphone */
+    }
+
+    section {
+        padding: 3rem 1.5rem;         /* Moins d'espace sur les côtés */
+    }
+
+    nav ul {
+        gap: 1.2rem;                  /* Les 3 liens restent sur une ligne : plus besoin de column */
+    }
+
+    
+    #apropos img {
+        height: auto;                 /* height: auto = la hauteur s'adapte à la largeur : l'illustration n'est plus coupée sur téléphone */
+    }
+}
+
+
+
+
+/* ===== SECTION MES OUTILS ===== */
+
+/* Personnalisation du fond de la section */
+#outils {
+     background-color: #E7F2F0; /* Fond bleu-vert clair */
+      padding-bottom: 2rem; /* Réduit l'espace intérieur sous les outils */
+}
+
+
+/* ===== CONTENEUR DES TROIS LOGOS ===== */
+
+.liste-outils {
+
+    display: grid; 
+    /* grid = système de mise en page qui organise les éléments en lignes et colonnes */
+
+    grid-template-columns: repeat(3, 1fr);
+    /* Crée 3 colonnes de même largeur */
+    /* repeat(3, ...) = répète la colonne 3 fois */
+    /* 1fr = une fraction de l'espace disponible */
+
+    gap: 20px;
+    /* gap = espace entre les trois outils */
+
+    max-width: 800px;
+    /* Largeur maximale du conteneur : 800 pixels */
+
+    margin: 30px auto;
+    /* 30px = espace extérieur en haut et en bas */
+    /* auto = centre horizontalement le conteneur */
+
+    padding: 35px 25px;
+    /* 35px = espace intérieur en haut et en bas */
+    /* 25px = espace intérieur à gauche et à droite */
+
+    background-color: #FFFFFF;
+    /* Fond blanc */
+
+    border-radius: 20px;
+    /* Arrondit les quatre coins du conteneur */
+
+    box-shadow: 0 5px 20px rgba(16, 77, 87, 0.10);
+    /* box-shadow = ajoute une ombre */
+    /* 0 = déplacement horizontal */
+    /* 5px = déplacement vertical */
+    /* 20px = flou de l'ombre */
+    /* rgba = couleur avec transparence */
+    /* 0.10 = opacité de 10 % */
+
+}
+
+
+/* ===== PRÉSENTATION DE CHAQUE OUTIL ===== */
+
+.outil {
+
+    display: flex;
+    /* flex = permet d'organiser les éléments dans un conteneur */
+
+    flex-direction: column;
+    /* column = place l'image au-dessus du texte */
+
+    align-items: center;
+    /* Centre les éléments sur l'axe horizontal */
+
+    justify-content: center;
+    /* Centre les éléments sur l'axe vertical */
+
+    text-align: center;
+    /* Centre le texte */
+
+    padding: 15px;
+    /* Ajoute de l'espace à l'intérieur de chaque outil */
+
+    transition: transform 0.3s ease;
+    /* transition = rend un changement visuel progressif */
+    /* transform = propriété que nous souhaitons animer */
+    /* 0.3s = durée de l'animation : 0,3 seconde */
+    /* ease = mouvement progressif et naturel */
+
+}
+
+
+/* ===== IMAGES DES LOGICIELS ===== */
+
+.outil img {
+
+    width: 75px;
+    /* Largeur totale de chaque logo */
+
+    height: 75px;
+    /* Hauteur totale de chaque logo */
+
+    box-sizing: border-box;
+    /* Inclut le padding dans les dimensions de 75px */
+
+    object-fit: contain;
+    /* Affiche l'image entière sans la déformer ni la couper */
+
+    background-color: #E7F2F0;
+    /* Ajoute un fond bleu-vert clair derrière chaque logo */
+
+    padding: 15px;
+    /* Ajoute de l'espace entre le logo et les bords de son fond */
+
+    border-radius: 20px;
+    /* Arrondit les coins du fond derrière le logo */
+
+}
+
+
+/* ===== NOM DES LOGICIELS ===== */
+
+.outil p {
+
+    margin-top: 15px;
+    /* Ajoute un espace entre le logo et son nom */
+
+    margin-bottom: 0;
+    /* Supprime l'espace sous le nom */
+
+    font-size: 1.1rem;
+    /* Taille de la police */
+    /* rem = unité basée sur la taille de police de référence */
+
+    font-weight: 600;
+    /* Rend le texte semi-gras */
+
+    color: #104D57;
+    /* Texte bleu canard */
+
+}
+
+
+/* ===== EFFET AU PASSAGE DE LA SOURIS ===== */
+
+.outil:hover {
+
+    transform: translateY(-5px);
+    /* :hover = lorsque la souris passe sur un outil */
+    /* translateY = déplace l'élément verticalement */
+    /* -5px = fait monter l'outil de 5 pixels */
+
+}
+
+
+/* ===== ADAPTATION AUX PETITS ÉCRANS ===== */
+
+@media (max-width: 600px) {
+
+    /* @media = applique des règles selon la taille de l'écran */
+    /* max-width: 600px = écran d'une largeur de 600px ou moins */
+
+    .liste-outils {
+
+        grid-template-columns: 1fr;
+        /* Passe de 3 colonnes à 1 seule colonne */
+
+        max-width: 300px;
+        /* Limite la largeur du conteneur à 300 pixels */
+
+    }
+
+}
+
+
+/* ===== ACCESSIBILITÉ DES ANIMATIONS ===== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    /* Respecte la préférence des utilisateurs qui réduisent les animations */
+
+    .outil {
+
+        transition: none;
+        /* Désactive l'animation progressive */
+
+    }
+
+    .outil:hover {
+
+        transform: none;
+        /* Désactive le déplacement au survol */
+
+    }
+
+}
+
+/* ===== EMPLACEMENT DU FUTUR CV ===== */
+
+.cv-attente {
+
+    display: inline-block;
+    /* Permet d'appliquer des espacements autour du texte */
+
+    margin-left: 12px;
+    /* Ajoute 12 pixels d'espace à gauche du CV */
+
+    padding: 12px 25px;
+    /* Ajoute de l'espace à l'intérieur de l'encadré */
+
+    border: 2px dashed #104D57;
+    /* Crée une bordure bleu canard en pointillés */
+    /* dashed = trait en pointillés */
+
+    border-radius: 30px;
+    /* Arrondit les coins de l'encadré */
+
+    color: #104D57;
+    /* Définit la couleur du texte */
+
+    font-weight: 600;
+    /* Affiche le texte en semi-gras */
+
+    opacity: 0.7;
+    /* Rend l'ensemble légèrement plus discret */
+
+}
+
+/* ===== OUTILS : 5 LOGOS SUR UNE LIGNE ===== */
+
+.liste-outils {
+    display: flex;             /* flex = place les outils côte à côte (remplace grid) */
+    flex-wrap: wrap;           /* flex-wrap: wrap = les outils passent à la ligne si la place manque */
+    justify-content: center;   /* justify-content: center = centre les outils, même ceux de la 2e ligne */
+}
+
+.outil {
+    width: 100px;              /* width = même largeur pour chaque outil : ils restent bien alignés */
+}
+
+/* ===== BOUTONS CONTACT SUR TÉLÉPHONE ===== */
+
+@media (max-width: 768px) {          /* @media = règles pour les petits écrans (768px ou moins) */
+
+    #contact .bouton + .bouton,
+    #contact .cv-attente {
+        margin-left: 0;              /* margin-left: 0 = plus de décalage à gauche : les boutons s'alignent sur le texte */
+        margin-top: 12px;            /* margin-top = espace au-dessus de chaque bouton */
+        margin-right: 12px;          /* margin-right = espace à droite, si les boutons sont sur la même ligne */
+    }
+
+}
+
+/* ===== ÉTIQUETTES ET COULEURS DES CARTES PROJETS ===== */
+
+.etiquette {
+    display: inline-block;       /* inline-block = l'étiquette garde la taille de son texte et peut avoir un espace intérieur */
+    margin: 0 0 4px 0;           /* margin = espace extérieur : seulement 4px sous l'étiquette */
+    padding: 4px 12px;           /* padding = espace entre le texte et le bord de l'étiquette */
+    border-radius: 2rem;         /* border-radius = coins très arrondis */
+    color: #FFFFFF;              /* Texte blanc */
+    font-size: 0.8rem;           /* Petit texte */
+    font-weight: 600;            /* Texte semi-gras */
+}
+
+.ecommerce { border-top-color: #A8472B; }                         /* Carte E-commerce : bande orange */
+.ecommerce .etiquette { background-color: #A8472B; }              /* Étiquette orange */
+
+.graphisme { border-top-color: #104D57; }                         /* Carte Graphisme : bande bleu canard */
+.graphisme .etiquette { background-color: #104D57; }              /* Étiquette bleu canard */
+
+.ux { border-top-color: #667B3A; }                                /* Carte UX research : bande vert olive */
+.ux .etiquette { background-color: #667B3A; }                     /* Étiquette vert olive */
+
+.mobile { border-top-color: #8F4545; }                            /* Carte Mobile : bande rouge-brun (couleur de l'appli Creative Flow) */
+.mobile .etiquette { background-color: #8F4545; }                 /* Étiquette rouge-brun */

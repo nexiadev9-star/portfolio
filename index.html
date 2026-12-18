@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<!-- Indique au navigateur que la page utilise HTML5 -->
+ <html lang="fr">   <!-- Début du document HTML, langue française -->
+    
+ <head>   <!-- Informations sur la page destinées au navigateur -->
+    <meta charset="UTF-8">   <!-- charset UTF-8 = affiche correctement les accents (é, à, ç...) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">   <!-- viewport = adapte la page à la largeur du téléphone ; indispensable pour que @media fonctionne -->
+    <title>Nexia – Designer UI en formation</title>   <!-- Titre affiché dans l'onglet du navigateur -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">   <!-- Google Fonts = télécharge la police Poppins ; à mettre AVANT style.css -->
+    <link rel="stylesheet" href="style.css">   <!-- link = relie le CSS au HTML ; rel = type de lien ; href = chemin du fichier CSS -->
+</head>   <!-- Fin des informations destinées au navigateur -->
+
+<body>
+    
+    <header>   <!-- En-tête de la page : nom, présentation et menu -->
+        <h1>NEXIA</h1>   <!-- h1 = titre principal de la page -->
+        <p class="metier">Designer UI en formation · Boutiques en ligne et applications mobiles</p>   <!-- Courte présentation de mon activité ; class="metier" = pour la mettre en forme avec CSS -->
+        
+        <nav>   <!-- Menu de navigation de la page -->
+            <ul>   <!-- ul = liste non ordonnée (sans numéros) -->
+                <li><a href="#apropos">À propos</a></li>   <!-- Lien vers la section À propos ; li = élément d'une liste -->
+                <li><a href="#projets">Projets</a></li>    <!-- Lien vers la section Mes projets -->
+                <li><a href="#outils">Outils</a></li>
+                <li><a href="#contact">Contact</a></li>    <!-- Lien vers la section Contact -->
+            </ul>
+        </nav>
+    </header>
+
+    <main>   <!-- Partie principale de la page -->
+
+        <section id="apropos">   <!-- Section À propos : id permet au menu de retrouver cette partie -->
+            <h2>À propos de moi</h2>   <!-- h2 = titre d'une section de la page -->
+
+            <div class="texte-apropos">
+                <p>   <!-- p = paragraphe de texte visible sur la page -->
+                        Je suis en formation
+                         <strong>Chef.fe de projet digital</strong>
+                          à Label École, à Roubaix, pour préparer
+                           le titre professionnel de
+                            <strong>Concepteur designer UI</strong>, de niveau 6 (bac +3).
+                        </p>
+                         <p>
+                             Curieuse et créative, je m'intéresse au design,
+                              à la transformation des objets et à la conception d'interfaces numériques simples et accessibles.
+                             </p>
+
+                        </div>    <!-- Illustration de mon espace de travail créatif -->
+                         <img src="images/bureau-creatif.png" alt="Bureau créatif avec ordinateur, maquettes UI, plante et carnet" width="550">
+                         </section>
+                         
+                         <section id="projets" class="projets">   <!-- Section qui regroupe les projets ; class="projets" = permet d'organiser les projets avec CSS -->
+                              <h2>Mes projets</h2>   <!-- h2 = titre de la section Mes projets -->
+                              
+                              <article class="carte ecommerce">   <!-- article = un projet ... -->
+                                <p class="etiquette">E-commerce</p>
+                                <h3>Réva — Mobilier upcyclé</h3>
+                                <p>       <!-- p = paragraphe qui décrit le projet -->
+                                    Réva est mon projet de boutique en ligne de meubles anciens <strong>transformés à la main</strong>.  <!-- Présentation générale du projet Réva --><!-- strong = met en valeur une information importante -->
+                                    Il comprend plusieurs aspects : la recherche UX, l'identité visuelle et la conception de l'interface du site.
+                                </p>
+                                <img src="images/Reva-logo-v2.png" alt="Logo du projet Réva" width="300">   <!-- img = affiche une image ; src = chemin du fichier ; alt = description de l'image -->
+                            </article>
+                                         
+                                         <article class="carte graphisme">   <!-- Deuxième projet : le flyer Réva -->
+                                            <p class="etiquette">Graphisme</p>
+                                            <h3>Réva — Identité visuelle</h3>  
+                                            <p>Création d'un flyer publicitaire pour présenter la boutique Réva et son univers de mobilier <em>upcyclé</em>.
+                                            </p>
+                                            <img src="images/flyer-recto-verso pour slide.png" alt="Flyer recto verso du projet Réva" width="300">
+                                          </article>
+                                          
+                                         <article class="carte ux">   <!-- Troisième projet : recherche UX et analyse heuristique -->
+                                            <p class="etiquette">Recherche UX</p>
+                                            <h3>Réva — Recherche UX</h3>
+                                            <p>Recherche sur les besoins des utilisateurs et analyse de sites concurrents à partir des 10 règles heuristiques de Nielsen.   
+                                            </p>
+                                            <ol>   <!-- ol = liste numérotée : travaux réalisés pour la recherche UX de Réva -->
+                                                <li>Interviews utilisateurs</li>
+                                                <li>Analyse concurrentielle</li>
+                                                <li>Audit heuristique de Nielsen</li>
+                                            </ol>
+                                                    <img src="images/LE DETOURNARIUM règles heuristiques.png" alt="Analyse heuristique du site Le Détournarium" width="300">
+                                                </article>
+                                                  
+                                                  <article class="carte mobile">   <!-- Quatrième projet : Creative Flow, réalisé chez Simplon -->
+                                                    <p class="etiquette">Mobile</p>
+                                                    <h3>Creative Flow – Application mobile</h3>
+                                                       <p>Projet d'application réalisé en équipe de trois chez Simplon.</p>
+                                                       <img src="images/creative-flow.png" alt="Écrans de l'application Creative Flow : accueil, carnet, discussions et profil" width="300">
+                                                    </article>
+                                                </section>
+                                                
+                                                <!-- ===== SECTION MES OUTILS ===== -->
+                                                 <!-- section = crée une nouvelle partie de mon portfolio -->
+                                                   <section id="outils">   <!-- id="outils" = identifiant unique qui permet de retrouver cette section -->
+                                                     <!-- h2 = titre de la section -->
+                                                      <h2>Mes outils</h2>
+                                                      
+                                                      <!-- div = conteneur qui permet de regrouper plusieurs éléments -->
+                                                        <div class="liste-outils">    <!-- class="liste-outils" = permet d'organiser les trois outils avec le CSS -->
+                                                             
+                                                              
+                                                                <div class="outil">   <!-- class="outil" = permet d'appliquer le même style à chaque logiciel -->
+                                                                   
+                                                                    
+                                                                    <!-- src = chemin vers le fichier image -->
+                                                                      <!-- alt = texte alternatif décrivant l'image --> 
+                                                                       <img src="images/logo-photoshop.png" alt="Logo du logiciel Photoshop" width="80">
+                                                                       <p>Photoshop</p>
+                                                                    </div>
+                                                                    
+                                                                    <!-- DEUXIÈME OUTIL : ILLUSTRATOR -->
+                                                                     
+                                                                    <div class="outil">
+                                                                        <img src="images/logo-illustrator.png" alt="Logo du logiciel Illustrator" width="80">
+                                                                         <p>Illustrator</p>
+                                                                        </div>
+                                                                        
+                                                                        <!-- TROISIÈME OUTIL : FIGMA -->
+                                                                         <div class="outil">
+                                                                             <img src="images/logo-figma.png" alt="Logo du logiciel Figma" width="80">
+                                                                              <!-- Nom du logiciel -->
+                                                                                <p>Figma</p>
+                                                                            </div>
+                                                                            
+                                                                            <!-- QUATRIÈME OUTIL : VS CODE -->
+                                                                             <div class="outil">
+                                                                                <img src="images/logo-vscode.png" alt="Logo du logiciel VS Code" width="80">
+                                                                                <p>VS Code</p>
+                                                                            </div>
+                                                                            
+                                                                            <!-- CINQUIÈME OUTIL : XCODE -->
+                                                                             <div class="outil">
+                                                                                <img src="images/logo-xcode.png" alt="Logo du logiciel Xcode" width="80">
+                                                                                <p>Xcode</p>
+                                                                            </div>
+                                                                        </div> <!-- Fin du conteneur liste-outils -->
+                                                                    </section> <!-- Fin de la section Mes outils -->
+                                                                    
+                                                                    <section id="contact">   <!-- Section Contact : permet aux visiteurs de me contacter -->
+                                                                        <h2>Contact</h2>   <!-- h2 = titre de la section Contact -->
+                                                                        <p>Une question, une idée de projet ? Écrivez-moi.</p>
+                                                                        <a class="bouton" href="mailto:nexiadev9@gmail.com">M'envoyer un e-mail</a>   <!-- class="bouton" = pour mettre le lien en forme de bouton ; mailto = ouvre la messagerie -->
+                                                                        
+                                                                        <!-- ===== LIEN VERS MON PROFIL LINKEDIN ===== -->
+                                                                         <!-- a = crée un lien cliquable -->
+                                                                          <!-- class="bouton" = réutilise le style CSS du bouton e-mail -->
+                                                                           <!-- href = indique l'adresse de destination -->
+                                                                            <!-- target="_blank" = ouvre LinkedIn dans un nouvel onglet -->
+                                                                             <!-- rel="noopener noreferrer" = renforce la sécurité et la confidentialité du lien -->
+                                                                              <a  class="bouton"
+                                                                              href="https://www.linkedin.com/in/Nexia-Thr"
+                                                                              target="_blank"
+                                                                              rel="noopener noreferrer">
+                                                                              Voir mon LinkedIn
+                                                                            </a>
+                                                                            
+                                                                            <!-- ===== EMPLACEMENT DE MON FUTUR CV ===== -->
+                                                                             <!-- span = permet d'afficher un texte sans créer de lien -->
+                                                                              <!-- class="cv-attente" = permet de personnaliser son apparence avec CSS -->
+                                                                               <!-- Le CV n'est pas encore disponible, donc cet élément n'est pas cliquable -->
+                                                                                
+                                                                               <span class="cv-attente">CV à venir</span>  <!-- span = élément n'est pas cliquable -->
+                                                                            </section>
+                                                                        </main>
+                                                                        <footer>   <!-- Pied de page du site -->
+                                                                            <p>© 2026 Nexia – Tous droits réservés</p>   <!-- p = paragraphe contenant la mention de copyright -->
+                                                                            <!-- Si l'Illustration est générée par IA, tu peux l'écrire ici comme sur ta slide, avec un second <p> -->
+                                                                                <p>Illustration générée par l'IA</p>
+                                                                            </footer>
+                                                                        </body>
+                                                                        </html>
