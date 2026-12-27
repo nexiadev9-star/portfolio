@@ -257,7 +257,7 @@ footer p {
 }
 
 
-/* ===== CONTENEUR DES TROIS LOGOS ===== */
+/* ===== CONTENEUR DES SIX LOGOS ===== */
 
 .liste-outils {
 
@@ -272,8 +272,8 @@ footer p {
     gap: 20px;
     /* gap = espace entre les trois outils */
 
-    max-width: 800px;
-    /* Largeur maximale du conteneur : 800 pixels */
+   max-width: 1000px;
+    /* Largeur maximale du conteneur : 1000 pixels */
 
     margin: 30px auto;
     /* 30px = espace extérieur en haut et en bas */
